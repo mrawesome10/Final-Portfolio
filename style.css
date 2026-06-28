@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0f19;
+    color: #ffffff;
+    line-height: 1.6;
+    transition: 0.4s;
+}
+
+body.light-mode {
+    background-color: #f4f7fc;
+    color: #111111;
+}
+
+header {
+    background-color: #101827;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.light-mode header {
+    background-color: white;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4da6ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a:link {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:visited {
+    color: #b8c6ff;
+}
+
+.nav-links a:hover {
+    color: #00d4ff;
+    transform: translateY(-2px);
+}
+
+.nav-links a:active {
+    color: gold;
+}
+
+body.light-mode .nav-links a:link {
+    color: black;
+}
+
+body.light-mode .nav-links a:visited {
+    color: darkblue;
+}
+
+.theme-btn {
+    background-color: #4da6ff;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.05);
+    background-color: #0077ff;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #4da6ff;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #4da6ff;
+    margin-bottom: 20px;
+    min-height: 40px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background-color: #0077ff;
+}
+
+section {
+    width: 90%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #4da6ff;
+    font-size: 32px;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #16213e;
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
+
+body.light-mode .card {
+    background-color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.4);
+}
+
+.skill-card h3,
+.project-card h3 {
+    color: #4da6ff;
+    margin-bottom: 15px;
+}
+
+.contact-card {
+    margin: auto;
+    max-width: 600px;
+}
+
+.contact-link:link {
+    color: #4da6ff;
+}
+
+.contact-link:visited {
+    color: #b066ff;
+}
+
+.contact-link:hover {
+    color: #00ffff;
+}
+
+.contact-link:active {
+    color: gold;
+}
+
+#skills-output {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #101827;
+    margin-top: 50px;
+}
+
+body.light-mode footer {
+    background-color: #e8e8e8;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: none;
+    z-index: 999;
+}
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+.fade-section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .profile-pic {
+        width: 180px;
+        height: 180px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}

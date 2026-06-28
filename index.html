@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Khaled | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button id="topBtn" onclick="scrollToTop()">
+        ↑
+    </button>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Ahmed Khaled
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-btn" onclick="toggleTheme()">
+                Dark Mode
+            </button>
+
+        </nav>
+    </header>
+
+    <section id="home" class="hero fade-section">
+
+        <div class="hero-content">
+
+            <img src="profile.jpg"
+                 alt="Ahmed Khaled"
+                 class="profile-pic">
+
+            <h1>Ahmed Khaled</h1>
+
+            <h2 id="typing-text"></h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                Here you can learn more about me,
+                my skills, projects, and interests.
+            </p>
+
+            <button onclick="showGreeting()">
+                Say Hello
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="fade-section">
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <div class="card">
+
+            <p>
+                I am someone who likes to mix seriousness with fun
+                to make tasks enjoyable rather than an obligation.
+                I enjoy learning new things, implementing ideas,
+                and listening to different perspectives and viewpoints.
+            </p>
+
+            <p>
+                I am currently studying Information Technology
+                at BITS College and continuously improving my
+                technical and communication skills.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="skills" class="fade-section">
+
+        <h2 class="section-title">
+            Skills
+        </h2>
+
+        <div class="cards-container">
+
+            <div class="card skill-card">
+                <h3>System Analysis & Design</h3>
+            </div>
+
+            <div class="card skill-card">
+                <h3>English-Arabic Interpretation</h3>
+                <p>Semi Professional</p>
+            </div>
+
+            <div class="card skill-card">
+                <h3>Vibe Coding</h3>
+            </div>
+
+            <div class="card skill-card">
+                <h3>Network Design & Implementation</h3>
+            </div>
+
+            <div class="card skill-card">
+                <h3>Web Design</h3>
+            </div>
+
+        </div>
+
+        <button onclick="displaySkills()">
+            Show Skills Using JavaScript
+        </button>
+
+        <div id="skills-output"></div>
+
+    </section>
+
+    <section id="projects" class="fade-section">
+
+        <h2 class="section-title">
+            Projects
+        </h2>
+
+        <div class="cards-container">
+
+            <div class="card project-card">
+
+                <h3>Cafeteria Management System</h3>
+
+                <p>
+                    A system designed to manage cafeteria operations,
+                    orders, and menu items efficiently.
+                </p>
+
+            </div>
+
+            <div class="card project-card">
+
+                <h3>Pharmacy Inventory Management System</h3>
+
+                <p>
+                    A project focused on organizing medicines,
+                    stock management, and inventory tracking.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="fade-section">
+
+        <h2 class="section-title">
+            Contact Me
+        </h2>
+
+        <div class="card contact-card">
+
+            <p>
+                Email:
+                <a class="contact-link"
+                   href="mailto:ahmedalharazi369@gmail.com">
+                    ahmedalharazi369@gmail.com
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a class="contact-link"
+                   href="https://github.com/mrawesome10"
+                   target="_blank">
+                    github.com/mrawesome10
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Ahmed Khaled | IT Student
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
